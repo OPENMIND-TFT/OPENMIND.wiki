@@ -1,0 +1,18 @@
+
+* ## 소개
+   * #### ⭐️ [프로젝트 정보](https://github.com/DanteSnow/OPENMIND/wiki/Home)
+   * #### 👨‍👨‍👧‍👧 [멤버 소개](https://github.com/DanteSnow/OPENMIND/wiki/멤버-소개)
+   * #### 💻 [기술 스택 및 협업 툴](https://github.com/DanteSnow/OPENMIND/wiki/기술-스택-및-협업-툴)
+
+* ## 개발 문서
+   * #### 📚 [사용 라이브러리](https://github.com/DanteSnow/OPENMIND/wiki/사용-라이브러리)
+   * #### 🔡 [코드 컨벤션](https://github.com/DanteSnow/OPENMIND/wiki/코드-컨벤션)
+   * #### 🕸 [Git 전략](https://github.com/DanteSnow/OPENMIND/wiki/Git-전략)
+
+* ## 팀 문서
+   * #### 📜 [회의&회고 기록](https://github.com/DanteSnow/OPENMIND/wiki/회의&회고-기록)
+   * #### 🏰 [팀 규칙](https://github.com/DanteSnow/OPENMIND/wiki/팀-규칙)
+
+
+
+
