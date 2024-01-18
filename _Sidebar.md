@@ -5,7 +5,6 @@
    * #### 💻 [기술 스택 및 협업 툴](https://github.com/OPENMIND-TFT/OPENMIND/wiki/기술-스택-및-협업-툴)
 
 * ## 개발 문서
-   * #### 📚 [사용 라이브러리](https://github.com/OPENMIND-TFT/OPENMIND/wiki/사용-라이브러리)
    * #### 🔡 [코드 컨벤션](https://github.com/OPENMIND-TFT/OPENMIND/wiki/코드-컨벤션)
    * #### 🕸 [Git 전략](https://github.com/OPENMIND-TFT/OPENMIND/wiki/Git-전략)
 
