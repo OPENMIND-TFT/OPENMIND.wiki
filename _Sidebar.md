@@ -9,7 +9,6 @@
    * #### 🕸 [Git 전략](https://github.com/OPENMIND-TFT/OPENMIND/wiki/Git-전략)
 
 * ## 팀 문서
-   * #### 📜 [회의&회고 기록](https://github.com/OPENMIND-TFT/OPENMIND/wiki/회의&회고-기록)
    * #### 🏰 [팀 규칙](https://github.com/OPENMIND-TFT/OPENMIND/wiki/팀-규칙)
 
 
