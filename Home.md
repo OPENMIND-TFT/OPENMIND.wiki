@@ -1,4 +1,4 @@
-<img width="700px" src="https://github.com/OPENMIND-TFT/OPENMIND/assets/72595163/7e3bfdd9-4632-4631-9c73-5535877889c2" width="800px" />
+<img width="600px" src="https://github.com/OPENMIND-TFT/OPENMIND/assets/72595163/7e3bfdd9-4632-4631-9c73-5535877889c2" width="800px" />
 
 ## OpenMind
 
