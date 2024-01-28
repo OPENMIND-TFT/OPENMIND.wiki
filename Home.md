@@ -1,4 +1,4 @@
-<img width="300" alt="스크린샷 2024-01-02 오후 2 59 29" src="https://github.com/haeyong9701/weekly8-modal/assets/72595163/3fb14239-07ea-408c-bd50-6393ce0aa34e">
+<img width="700px" src="https://github.com/OPENMIND-TFT/OPENMIND/assets/72595163/7e3bfdd9-4632-4631-9c73-5535877889c2" width="800px" />
 
 ## OpenMind
 
