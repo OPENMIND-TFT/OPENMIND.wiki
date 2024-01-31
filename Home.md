@@ -9,4 +9,4 @@
 
 ## 배포 주소
 
-### <a href="https://www.naver.com" target="_blank" rel="noopener noreferrer">Null</a>
+### <a href="https://merry-licorice-4358a9.netlify.app/" target="_blank" rel="noopener noreferrer">OPENMIND</a>
