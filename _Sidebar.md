@@ -12,7 +12,7 @@
 
 * ## 팀 문서
    * #### 🏰 [팀 규칙](https://github.com/OPENMIND-TFT/OPENMIND/wiki/팀-규칙)
-   * #### 🏰 [협업 소감](https://github.com/OPENMIND-TFT/OPENMIND/wiki/협업-소감)
+   * #### 💌 [협업 소감](https://github.com/OPENMIND-TFT/OPENMIND/wiki/협업-소감)
 
 
 
