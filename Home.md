@@ -9,4 +9,4 @@
 
 ## 배포 주소
 
-### <a href="https://merry-licorice-4358a9.netlify.app/" target="_blank" rel="noopener noreferrer">OPENMIND</a>
+### <a href="https://fastidious-gecko-7937eb.netlify.app/" target="_blank" rel="noopener noreferrer">OPENMIND</a>
