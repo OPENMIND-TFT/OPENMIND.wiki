@@ -1,4 +1,5 @@
-<img width="600px" src="https://github.com/OPENMIND-TFT/OPENMIND/assets/72595163/7e3bfdd9-4632-4631-9c73-5535877889c2" width="800px" />
+<img width="600px" src="https://github.com/OPENMIND-TFT/OPENMIND/assets/150772344/da37ed27-145e-4513-8809-87d20723ee32" width="800px" />
+
 
 ## Party-Time-Job
 
@@ -9,4 +10,4 @@
 
 ## 배포 주소
 
-### <a href="https://www.naver.com/" target="_blank" rel="noopener noreferrer">OPENMIND</a>
+### <a href="https://www.naver.com/" target="_blank" rel="noopener noreferrer">Party-Time-Job</a>
